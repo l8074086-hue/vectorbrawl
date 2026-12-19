@@ -1,0 +1,12 @@
+package main
+import rl "vendor:raylib"
+
+SPAWN_OFFSET :: 280.0
+JUMP_SPEED :: 700.0
+GRAVITY :: 1800.0
+
+LEFT_SPAWN_POSITION :: rl.Vector2{760, 560}
+RIGHT_SPAWN_POSITION :: rl.Vector2{
+    f32(WINDOW_W) - LEFT_SPAWN_POSITION.x - 50,
+    LEFT_SPAWN_POSITION.y,
+}

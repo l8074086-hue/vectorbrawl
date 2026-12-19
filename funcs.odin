@@ -32,3 +32,16 @@ draw_menus :: proc(
 		draw_y += MENU_ITEM_GAP
 	}
 }
+
+
+updatePlayerPos :: proc(player: character, dt: f32) -> character {
+    newPlayer := player
+
+    if !newPlayer.grounded {
+        newPlayer.velocity.y += GRAVITY * dt
+    }
+    newPlayer.pos.x += newPlayer.velocity.x * dt
+    newPlayer.pos.y += newPlayer.velocity.y * dt
+
+    return newPlayer
+}
